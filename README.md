@@ -1,5 +1,7 @@
 # Signals
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Signals is the Vibe Coding Agency's real-time intelligence dashboard. It combines a cinematic product website with a live dashboard that tracks threats, flights, shipping, war news, satellites, entities, and autonomous agent missions.
 
 ## What it does
